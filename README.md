@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <code>iOS 26.0+</code> &middot; <code>Education</code> &middot; <code>Version 7</code> &middot; <code>Free</code> &middot; Built by <a href="https://ingoampt.com">INGOAMPT</a> (Vienna, Austria)
+  <code>iOS 26.0+</code> &middot; <code>Education</code> &middot; <code>Version 7</code> &middot; Built by <a href="https://ingoampt.com">INGOAMPT</a> (Vienna, Austria)
 </p>
 
 ---
